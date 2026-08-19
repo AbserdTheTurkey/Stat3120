@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T07:12:00Z",
+  "_captured_run_id": "r_746306276db44611b644290331169d05",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote finstats (20 rows, 4 columns).",
+    "NOTE: Output dataset stdres written.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,245 @@
+                                                The UNIVARIATE Procedure
+                                              Variable:  HumanCapitalIndex
+
+                                                        Moments
+
+                            N                          20    Sum Weights                 20
+                            Mean                   0.6305    Sum Observations         12.61
+                            Std Deviation      0.15101324    Variance              0.022805
+                            Skewness           -0.5468326    Kurtosis             -1.156937
+                            Uncorrected SS         8.3839    Corrected SS          0.433295
+                            Coeff Variation    23.9513473    Std Error Mean      0.03376759
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      0.63050     Std Deviation            0.15101
+                                 Median    0.66000     Variance                 0.02281
+                                 Mode      0.77000     Range                    0.44000
+                                                       Interquartile Range      0.26500
+
+
+                                      Basic Confidence Limits Assuming Normality
+ 
+                                 Parameter          Estimate     95% Confidence Limits
+
+                                 Mean                0.63050       0.55982     0.70118
+                                 Std Deviation       0.15101       0.11484     0.22057
+                                 Variance            0.02281       0.01319     0.04865
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.882669735  0.019767091
+Kolmogorov-Smirnov  0.195014422  0.382576266
+Anderson-Darling    0.842123617      0.01
+Cramer-von Mises    0.130664633  0.4575313
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.67175    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  GovEdExpendPerGDP
+
+                                                        Moments
+
+                            N                          20    Sum Weights                 20
+                            Mean                    4.755    Sum Observations          95.1
+                            Std Deviation      1.64139703    Variance            2.69418421
+                            Skewness            0.1463554    Kurtosis            -0.0946351
+                            Uncorrected SS         503.39    Corrected SS           51.1895
+                            Coeff Variation    34.5193907    Std Error Mean      0.36702753
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      4.75500     Std Deviation            1.64140
+                                 Median    4.65000     Variance                 2.69418
+                                 Mode      5.30000     Range                    6.20000
+                                                       Interquartile Range      1.75000
+
+
+                                      Basic Confidence Limits Assuming Normality
+ 
+                                 Parameter          Estimate     95% Confidence Limits
+
+                                 Mean                4.75500       3.98680     5.52320
+                                 Std Deviation       1.64140       1.24827     2.39738
+                                 Variance            2.69418       1.55817     5.74742
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.976569189  0.882580844
+Kolmogorov-Smirnov  0.119931706  0.903485195
+Anderson-Darling    0.202784021      0.15
+Cramer-von Mises    0.029951379  0.979007702
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.95543    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  GovEdExpendPerTotal
+
+                                                        Moments
+
+                            N                          20    Sum Weights                 20
+                            Mean                   13.585    Sum Observations         271.7
+                            Std Deviation      3.97575216    Variance            15.8066053
+                            Skewness           0.66700712    Kurtosis            2.24101369
+                            Uncorrected SS        3991.37    Corrected SS          300.3255
+                            Coeff Variation    29.2657502    Std Error Mean      0.88900521
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     13.58500     Std Deviation            3.97575
+                                 Median   13.60000     Variance                15.80661
+                                 Mode     11.90000     Range                   19.00000
+                                                       Interquartile Range      4.20000
+
+
+                                      Basic Confidence Limits Assuming Normality
+ 
+                                 Parameter          Estimate     95% Confidence Limits
+
+                                 Mean               13.58500      11.72429    15.44571
+                                 Std Deviation       3.97575       3.02352     5.80687
+                                 Variance           15.80661       9.14168    33.71975
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.95518024  0.452579347
+Kolmogorov-Smirnov  0.106278357  0.959727207
+Anderson-Darling    0.317966524      0.15
+Cramer-von Mises    0.038573746  0.944550592
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  15.28113    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+
+                         Normal Probability Plot
+       0.8+                                    ++ *    *
+          |                            ** **+*+*
+          |                           *   ++
+          |                          *  ++
+          |                           ++
+          |                        *++
+          |                      **
+          |                    +*
+          |                  +*
+          |               +++*
+          |             ++ *
+          |           ++
+          |         ++*  *
+      0.36+      *++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+
+                         Normal Probability Plot
+       7.9+                                           +*+
+          |                                       *+++
+          |                                    *+++
+          |                                  *++
+          |                                *+
+          |                            **+*
+          |                          +*+
+          |                       +*+*
+          |                   *+***
+          |                *+*+
+          |              *++
+          |           +++
+          |        +++*
+       1.7+     +*+
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+
+                         Normal Probability Plot
+      24.5+                                            *
+          |                                               ++++
+          |                                            +++
+          |                                        ++++
+          |                                    ++++
+          |                                 +*+*  *
+          |                             *+**
+          |                         +***
+          |                      ***
+          |                  **+*
+          |              *+*+
+          |           *++
+          |       ++++
+       5.5+   +++*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+                    The CORR Procedure
+          3 Variables:    HumanCapitalIndex   GovEdExpendPerGDP   GovEdExpendPerTotal
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+HumanCapitalIndex          20   0.63050   0.15101   12.61000   0.36000   0.80000
+GovEdExpendPerGDP          20   4.75500   1.64140   95.10000   1.70000   7.90000
+GovEdExpendPerTotal        20  13.58500   3.97575  271.70000   5.50000  24.50000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+            HumanCapitalIndex  GovEdExpendPerGDP  GovEdExpendPerTotal
+--------  --------  --------  --------
+HumanCapitalIndex   1.00000   0.62860  -0.21721
+              .       0.0030    0.3576
+GovEdExpendPerGDP   0.62860   1.00000   0.27136
+            0.0030      .       0.2471
+GovEdExpendPerTotal  -0.21721   0.27136   1.00000
+            0.3576    0.2471      .

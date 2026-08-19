@@ -1,0 +1,38 @@
+                                                   The FREQ Procedure
+
+Table of ExpCat by CompCat
+
+Frequency
+Expected
+Cell Chi-Square
+
+ExpCat |       LOW |       MED |      HIGH |      Total
+-------+-----------+-----------+-----------+-----------
+LOW    |         4 |         2 |         1 |          7
+       |      2.10 |      2.45 |      2.45 |           
+       |    1.7190 |    0.0827 |    0.8582 | Cell Chi
+-------+-----------+-----------+-----------+-----------
+MED    |         2 |         4 |         2 |          8
+       |      2.40 |      2.80 |      2.80 |           
+       |    0.0667 |    0.5143 |    0.2286 | Cell Chi
+-------+-----------+-----------+-----------+-----------
+HIGH   |         0 |         1 |         4 |          5
+       |      1.50 |      1.75 |      1.75 |           
+       |    1.5000 |    0.3214 |    2.8929 | Cell Chi
+-------+-----------+-----------+-----------+-----------
+Total  |         6 |         7 |         7 |         20
+
+Statistics for Table of ExpCat by CompCat
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                4 8.1837       0.0851
+Likelihood Ratio Chi-Square               4 8.8233       0.0657
+Mantel-Haenszel Chi-Square                1 6.2678       0.0123
+
+Phi Coefficient                      0.6397
+Contingency Coefficient              0.5389
+Cramer's V                           0.4523
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T07:28:00Z",
+  "_captured_run_id": "r_c251f4f2a9e249f297c3642bf1d4979b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote finstats_chi (13 rows, 2 columns).",
+    "NOTE: PROC SGPLOT data=finstats_chi",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

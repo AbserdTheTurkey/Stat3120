@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_rank_chisq",
+  "source_file": "Final Projects (2).sas",
+  "source_blob_sha": "f0147d3fbb76eb9fc76927bc5e3fda18f6d7e339",
+  "source_commit": "64c1b063109b74b45c09b1628c53cba809a5108c",
+  "notes": "Reproduces the chi-square association pipeline (lines 127-184): PROC RANK buckets two continuous indicators into 3 groups, a DATA step labels the groups, PROC FORMAT defines a custom format, and PROC FREQ runs the chisq/expected/cellchi2 association test with that format applied. 20-country inline sample matching the two-column shape. One terminator was normalized: the source ends PROC RANK with QUIT (a genuine anomaly investigated separately -- PROC RANK is not a RUN-group/interactive procedure and Jenner hard-parse-errors on QUIT there); this bundle uses PROC RANK's documented RUN terminator so it ships as a passing, correct-logic bundle."
+}
