@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_freq_means_nmiss",
+  "source_file": "Final Projects (2).sas",
+  "source_blob_sha": "f0147d3fbb76eb9fc76927bc5e3fda18f6d7e339",
+  "source_commit": "64c1b063109b74b45c09b1628c53cba809a5108c",
+  "notes": "Reproduces the indicator allow-list filter (lines 24-37) plus the PROC FREQ (by indicator, by country) and PROC MEANS NMISS profiling step (lines 38-46) from the original project. Original reads an imported World Bank EdStats XLSX via a hardcoded local libname; here the same three-indicator, three-country slice is supplied inline via DATALINES matching the source's column shape (Country name / indicator name / year columns), so the bundle is self-contained."
+}

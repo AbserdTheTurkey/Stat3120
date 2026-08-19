@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_univariate_output_summary",
+  "source_file": "Final Projects (2).sas",
+  "source_blob_sha": "f0147d3fbb76eb9fc76927bc5e3fda18f6d7e339",
+  "source_commit": "64c1b063109b74b45c09b1628c53cba809a5108c",
+  "notes": "Reproduces the closing PROC UNIVARIATE + OUTPUT OUT= summary-statistics step (lines 209-217), which writes mean/median/std/skewness/kurtosis of CompletionRateUpperSec to a small summary dataset. One fix applied: the source is missing the semicolon ending 'proc univariate data=project.finstats' (it runs straight into the VAR statement, which is invalid SAS and Jenner correctly rejects as a parse error, confirmed against SAS 9.4 PROC UNIVARIATE statement syntax); written here as two properly terminated statements. Input is a 15-value inline sample of CompletionRateUpperSec matching the original column."
+}

@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option VALIDVARNAME changed to ANY.
+NOTE: DATA finstats
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote finstats (15 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: Output dataset StatsSummary has 1 observations and 5 variables.
+NOTE: PROC PRINT data=StatsSummary
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables

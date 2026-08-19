@@ -1,0 +1,37 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option VALIDVARNAME changed to ANY.
+NOTE: DATA finstats_chi
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote finstats_chi (20 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC RANK data=finstats_chi out=finstats_chi groups=3
+
+
+NOTE: Read 20 rows from finstats_chi.
+NOTE: Wrote finstats_chi (20 rows, 5 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA finstats_chi
+
+
+NOTE: Read 20 rows from finstats_chi.
+NOTE: Wrote finstats_chi (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT ExpFmt defined (3 ranges).
+NOTE: PROC SORT data=finstats_chi
+
+NOTE: Read 20 rows from finstats_chi.
+NOTE: Wrote finstats_chi (20 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

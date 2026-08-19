@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T07:22:00Z",
+  "_captured_run_id": "r_82626f07e44a47608b97dd3e84018e40",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC RANK data=finstats_chi out=finstats_chi groups=3",
+    "NOTE: FORMAT ExpFmt defined (3 ranges).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

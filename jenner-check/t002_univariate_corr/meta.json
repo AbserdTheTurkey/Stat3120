@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_univariate_corr",
+  "source_file": "Final Projects (2).sas",
+  "source_blob_sha": "f0147d3fbb76eb9fc76927bc5e3fda18f6d7e339",
+  "source_commit": "64c1b063109b74b45c09b1628c53cba809a5108c",
+  "notes": "Reproduces the PROC UNIVARIATE (cibasic, normal, plot) and PROC CORR (Pearson, scatter matrix with histograms) profiling of HumanCapitalIndex / GovEdExpendPerGDP / GovEdExpendPerTotal (lines 99-111). Original data comes from a project.finstats table built from an imported World Bank EdStats XLSX filtered to 2018; here 20 countries' worth of values are supplied inline via DATALINES in the same three-column shape and realistic value ranges, so the bundle is self-contained."
+}

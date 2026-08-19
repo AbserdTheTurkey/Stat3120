@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_reg_resid_univariate",
+  "source_file": "Final Projects (2).sas",
+  "source_blob_sha": "f0147d3fbb76eb9fc76927bc5e3fda18f6d7e339",
+  "source_commit": "64c1b063109b74b45c09b1628c53cba809a5108c",
+  "notes": "Reproduces the PROC REG model (HumanCapitalIndex on GovEdExpendPerGDP + GovEdExpendPerTotal, with STB/CLB/VIF), the OUTPUT OUT= step capturing predicted values and studentized residuals, and the follow-up PROC UNIVARIATE / PROC MEANS on those residuals (lines 112-125). Same 20-country inline sample as t002, matching the original three-predictor column shape."
+}

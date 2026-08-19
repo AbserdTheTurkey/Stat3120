@@ -1,0 +1,61 @@
+                                                The UNIVARIATE Procedure
+                                           Variable:  CompletionRateUpperSec
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                       69.760000    Sum Observations         1046.400000
+Std Deviation              23.928996    Variance                  572.596857
+Skewness                   -0.625354    Kurtosis                   -0.862903
+Uncorrected SS          81013.220000    Corrected SS             8016.356000
+Coeff Variation            34.301887    Std Error Mean              6.178440
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      69.760000  Std Deviation   23.928996
+Median    72.300000  Variance       572.596857
+Mode              .  Range           73.900000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      22.100000
+1%          22.100000
+5%          22.100000
+10%         38.500000
+25% Q1      48.200000
+50% Median  72.300000
+75% Q3      91.200000
+90%         93.600000
+95%         96.000000
+99%         96.000000
+100% Max    96.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+22.100000         9  90.100000         7
+38.500000         4  91.200000         3
+41.000000         1  92.400000         8
+48.200000        14  93.600000        10
+55.900000        12  96.000000        13
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.29088    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+  Obs   Mean  MEDIAN         STDDEV       Skewness       Kurtosis
+-----  -----  ------  -------------  -------------  -------------
+    1  69.76    72.3  23.9289961583  -0.6253542604  -0.8629028188
+

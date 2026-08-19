@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sgplot_vbar",
+  "source_file": "Final Projects (2).sas",
+  "source_blob_sha": "f0147d3fbb76eb9fc76927bc5e3fda18f6d7e339",
+  "source_commit": "64c1b063109b74b45c09b1628c53cba809a5108c",
+  "notes": "Reproduces the clustered vbar chart (PROC SGPLOT vbar ... group= ... groupdisplay=cluster, xaxis discreteorder=data), unmodified from lines 166-175, including the source's own PROC SGPLOT ... quit; terminator (SGPLOT is an ODS Graphics procedure and accepted QUIT with no issue). Input is a small inline sample of pre-bucketed LOW/MED/HIGH labels matching the shape PROC RANK + the labeling DATA step would have produced upstream in the original pipeline."
+}

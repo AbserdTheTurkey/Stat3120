@@ -1,0 +1,24 @@
+                                                   The FREQ Procedure
+
+                                                                                            Cumulative    Cumulative
+indicator name                                                    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------------------------------------------------
+Completion rate, upper secondary education, both sexes (%)                3     33.33            3        33.33
+Government expenditure on education as a percentage of GDP (%)            3     33.33            6        66.67
+Literacy rate, population 25-64 years, both sexes (%)                     3     33.33            9       100.00
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+Country name    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+Afghanistan             3     33.33            3        33.33
+Albania                 3     33.33            6        66.67
+Australia               3     33.33            9       100.00
+                                                  The MEANS Procedure
+
+ Variable   N Miss
+ -----------------
+ Y2018           1
+ Y2019           1
+ -----------------
+

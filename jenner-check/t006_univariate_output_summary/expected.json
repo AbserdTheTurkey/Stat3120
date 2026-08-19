@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T07:35:00Z",
+  "_captured_run_id": "r_be95cea7dbd84d4b977f66fbbcb8c039",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote finstats (15 rows, 1 columns).",
+    "NOTE: Output dataset StatsSummary has 1 observations and 5 variables.",
+    "NOTE: PROC PRINT completed: 1 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

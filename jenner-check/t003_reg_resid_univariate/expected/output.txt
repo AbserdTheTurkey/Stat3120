@@ -1,0 +1,129 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                         Dependent Variable: HumanCapitalIndex                                          
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2         0.24155      0.12078     10.71    0.0010
+Error                  17         0.19174      0.01128                    
+Corrected Total        19         0.43329                                 
+
+Root MSE           0.10620    R-Square            0.5575
+Dependent Mean       0.63050    Adj R-Sq            0.5054
+Coeff Var         16.84417
+
+                                                                              Parameter Estimates                                                                              
+
+Variable                   DF  Estimate  Standard Error   t Value  Pr > |t|  Standardized Estimate  Tolerance  Variance Inflation  95% Confidence Limits  95% Confidence Limits
+-------------------  --------  --------  --------------  --------  --------  ---------------------  ---------  ------------------  ---------------------  ---------------------
+Intercept                   1   0.52182         0.09991      5.22    <.0001                0.00000          .                   .                0.31104                0.73260
+GovEdExpendPerGDP           1   0.06828         0.01542      4.43    0.0004                0.74220    0.92636             1.07949                0.03575                0.10082
+GovEdExpendPerTotal         1  -0.01590         0.00637     -2.50    0.0231               -0.41862    0.92636             1.07949               -0.02933               -0.00247
+
+                Output Statistics                 
+
+     Obs  RStudent    DFFITS  Cook's D  Hat Diag H
+--------  --------  --------  --------  ----------
+       1   -1.5224   -0.5018  0.077906      0.0980
+       2    0.6173    0.1664  0.009573      0.0677
+       3    1.2370    0.3009  0.029273      0.0559
+       4   -0.0936   -0.0465  0.000767      0.1983
+       5   -0.3212   -0.1342  0.006336      0.1486
+       6   -1.2579   -0.3638  0.042654      0.0772
+       7    1.1281    0.2932  0.028208      0.0633
+       8   -0.6050   -0.3244  0.036434      0.2233
+       9   -0.9542   -0.9188  0.282899      0.4811
+      10   -0.2698   -0.1198  0.005060      0.1647
+      11    0.4655    0.1614  0.009107      0.1074
+      12   -0.6447   -0.1803  0.011216      0.0725
+      13    1.8086    0.7225  0.153486      0.1376
+      14   -0.8265   -0.2814  0.026890      0.1039
+      15    0.7196    0.2631  0.023740      0.1179
+      16   -2.6057   -1.9758  0.970662      0.3651
+      17   -0.4058   -0.2302  0.018578      0.2434
+      18    0.7470    0.2630  0.023668      0.1103
+      19    0.5435    0.1701  0.010060      0.0892
+      20    1.2742    0.3620  0.042145      0.0747
+
+                                                The UNIVARIATE Procedure
+                                       Variable:  RESIDS  (Studentized Residual)
+
+                                                        Moments
+
+                            N                          20    Sum Weights                 20
+                            Mean               -0.0351394    Sum Observations     -0.702788
+                            Std Deviation      1.04467762    Variance            1.09135133
+                            Skewness           -0.2533886    Kurtosis            -0.5712334
+                            Uncorrected SS     20.7603709    Corrected SS        20.7356754
+                            Coeff Variation    -2972.9524    Std Error Mean      0.23359702
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     -0.03514     Std Deviation            1.04468
+                                 Median   -0.18696     Variance                 1.09135
+                                 Mode           .      Range                    3.94916
+                                                       Interquartile Range      1.48863
+
+
+                                      Basic Confidence Limits Assuming Normality
+ 
+                                 Parameter          Estimate     95% Confidence Limits
+
+                                 Mean               -0.03514      -0.52406     0.45378
+                                 Std Deviation       1.04468       0.79447     1.52583
+                                 Variance            1.09135       0.63118     2.32815
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.972146084  0.799403929
+Kolmogorov-Smirnov  0.137889822  0.792871588
+Anderson-Darling    0.254542026      0.15
+Cramer-von Mises    0.044097719  0.915837735
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -0.15043    Pr > |t|    0.8820
+                                    Sign           M        -1    Pr >= |M|   0.8238
+                                    Signed Rank    S         0    Pr >= |S|   1.0000
+
+
+
+                         Normal Probability Plot
+    1.6987+                                         +++*
+          |                                      +*+
+          |                                  *+*+
+          |                               **++
+          |                           ***++
+          |                          +++
+          |                       +++*
+          |                    ++***
+          |                 +** *
+          |              ++*
+          |           *++*
+          |         +++
+          |      +++
+   -2.2505+   +++*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+                                                  The MEANS Procedure
+
+ Variable  Label                       N           Mean        Std Dev        Minimum        Maximum
+ ---------------------------------------------------------------------------------------------------
+ RESIDS    Studentized Residual       20     -0.0351394      1.0446776     -2.2504850      1.6986730
+ ---------------------------------------------------------------------------------------------------
+
